@@ -1,0 +1,1 @@
+In regards to Jenkins, I learned to push commits to a repository through webhooks to be received in Jenkins. I also learned how to give users access to the jobs in Jenkins, how to add plugins, and how to trigger a build through the completion of one job.
